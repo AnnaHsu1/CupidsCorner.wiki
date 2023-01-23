@@ -15,5 +15,3 @@
 
 * Finish sprint 1 by January 25th and have another team meeting finalize document
 
-Written by Anna Hsu
-
