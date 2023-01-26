@@ -1,4 +1,4 @@
-### Date & Time: January 22 2023, 8:00 - 9:00 PM
+### Date & Time: January 25 2023, 8:00 - 9:00 PM
 ### Members: All present
 
 ### Meeting discussion
